@@ -1,0 +1,30 @@
+{
+  "net": [
+    "sheets.googleapis.com",
+    "oauth2.googleapis.com"
+  ],
+  "env": {
+    "CLIENT_ID": {
+      "type": "text",
+      "label": "OAuth client ID",
+      "description": "From your Google Cloud OAuth client (Desktop app)."
+    },
+    "CLIENT_SECRET": {
+      "type": "secret",
+      "label": "OAuth client secret",
+      "description": "From the same Google Cloud OAuth client."
+    },
+    "REFRESH_TOKEN": {
+      "type": "secret",
+      "label": "Refresh token",
+      "description": "Saved by the login command for the account it runs with."
+    }
+  },
+  "methods": {
+    "getSpreadsheet": { "read": true, "write": false },
+    "listSheets": { "read": true, "write": false },
+    "readRange": { "read": true, "write": false },
+    "readRanges": { "read": true, "write": false },
+    "listNamedRanges": { "read": true, "write": false }
+  }
+}
